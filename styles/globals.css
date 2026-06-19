@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── SmilingLoans Global Dashboard Styles ── */
+:root {
+  --brand-primary: #2563eb;
+  --brand-dark:    #1e3a8a;
+  --brand-light:   #dbeafe;
+  --sidebar-w:     260px;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-gray-50 text-gray-900 antialiased; }
+
+/* ── Priority badges ── */
+.badge-p1 { @apply bg-red-100 text-red-700 border border-red-300; }
+.badge-p2 { @apply bg-orange-100 text-orange-700 border border-orange-300; }
+.badge-p3 { @apply bg-yellow-100 text-yellow-700 border border-yellow-300; }
+.badge-p4 { @apply bg-gray-100 text-gray-600 border border-gray-300; }
+
+/* ── Stage pill colours ── */
+.stage-pill { @apply text-xs font-semibold px-2 py-0.5 rounded-full capitalize; }
+.stage-inquiry_submitted     { @apply bg-slate-100 text-slate-700; }
+.stage-advisor_assigned      { @apply bg-blue-100 text-blue-700; }
+.stage-details_collection    { @apply bg-indigo-100 text-indigo-700; }
+.stage-hot_lead              { @apply bg-orange-100 text-orange-700; }
+.stage-bank_matching         { @apply bg-purple-100 text-purple-700; }
+.stage-offers_ready          { @apply bg-yellow-100 text-yellow-700; }
+.stage-doc_collection_scheduled { @apply bg-sky-100 text-sky-700; }
+.stage-docs_collected        { @apply bg-teal-100 text-teal-700; }
+.stage-processing            { @apply bg-cyan-100 text-cyan-700; }
+.stage-sanctioned            { @apply bg-green-100 text-green-700; }
+.stage-disbursed             { @apply bg-emerald-100 text-emerald-700; }
+.stage-lost                  { @apply bg-red-100 text-red-700; }
+
+/* ── Dashboard card ── */
+.dash-card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-200 p-5;
+}
+
+/* ── Dashboard stat card ── */
+.stat-card {
+  @apply bg-white rounded-xl shadow-sm border border-gray-200 p-4 flex items-center gap-4;
+}
+
+/* ── Table ── */
+.sl-table { @apply w-full text-sm; }
+.sl-table thead tr { @apply bg-gray-50 border-b border-gray-200; }
+.sl-table th { @apply px-4 py-3 text-left font-semibold text-gray-600 text-xs uppercase tracking-wider; }
+.sl-table td { @apply px-4 py-3 text-gray-800; }
+.sl-table tbody tr { @apply border-b border-gray-100 hover:bg-blue-50 transition-colors; }
+
+/* ── Input ── */
+.sl-input {
+  @apply w-full border border-gray-300 rounded-lg px-3 py-2 text-sm
+         focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent
+         bg-white placeholder-gray-400;
+}
+.sl-select {
+  @apply sl-input appearance-none cursor-pointer;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  @apply inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white
+         font-semibold px-4 py-2 rounded-lg text-sm transition-colors disabled:opacity-50;
+}
+.btn-secondary {
+  @apply inline-flex items-center gap-2 bg-white hover:bg-gray-50 text-gray-700
+         font-semibold px-4 py-2 rounded-lg text-sm border border-gray-300 transition-colors;
+}
+.btn-danger {
+  @apply inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white
+         font-semibold px-4 py-2 rounded-lg text-sm transition-colors;
+}
+.btn-success {
+  @apply inline-flex items-center gap-2 bg-green-600 hover:bg-green-700 text-white
+         font-semibold px-4 py-2 rounded-lg text-sm transition-colors;
+}
+
+/* ── Spinner ── */
+.spinner {
+  @apply inline-block h-5 w-5 border-2 border-blue-600 border-t-transparent rounded-full animate-spin;
+}
+
+/* ── Modal overlay ── */
+.modal-overlay {
+  @apply fixed inset-0 bg-black/40 backdrop-blur-sm z-50 flex items-center justify-center p-4;
+}
+.modal-box {
+  @apply bg-white rounded-2xl shadow-2xl w-full max-w-lg p-6 relative max-h-[90vh] overflow-y-auto;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+/* ── Sidebar ── */
+.sidebar-link {
+  @apply flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium
+         text-gray-600 hover:bg-blue-50 hover:text-blue-700 transition-colors;
+}
+.sidebar-link.active { @apply bg-blue-600 text-white hover:bg-blue-700 hover:text-white; }
+
+/* ── Toast ── */
+.toast-success { @apply bg-green-600 text-white px-4 py-3 rounded-xl shadow-lg text-sm font-medium; }
+.toast-error   { @apply bg-red-600 text-white px-4 py-3 rounded-xl shadow-lg text-sm font-medium; }
