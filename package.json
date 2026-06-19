@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   },
   "keywords": [],
   "author": "",
@@ -13,6 +15,8 @@
     "@supabase/supabase-js": "^2.108.2",
     "axios": "^1.18.0",
     "bcryptjs": "^3.0.3",
+    "cookie": "^1.1.1",
+    "jose": "^6.2.3",
     "jsonwebtoken": "^9.0.3",
     "next": "^14.2.35",
     "node-cron": "^4.2.1",

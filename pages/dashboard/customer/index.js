@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { useRouter } from 'next/router';
-import DashboardLayout from '../../components/layout/DashboardLayout';
-import { StageBadge, Spinner, LoadingPage, EmptyState, ToastContainer, formatAmount, timeAgo } from '../../components/shared/UI';
-import { useSession, useApi } from '../../lib/hooks';
+import DashboardLayout from '../../../components/layout/DashboardLayout';
+import { StageBadge, Spinner, LoadingPage, EmptyState, ToastContainer, formatAmount, timeAgo } from '../../../components/shared/UI';
+import { useSession, useApi } from '../../../lib/hooks';
 
 // Stage progress order for the visual tracker
 const STAGES = [
